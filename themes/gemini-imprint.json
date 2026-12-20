@@ -1,0 +1,33 @@
+{
+  "id": "gemini-imprint",
+  "label": "Gemini 觉醒烙印",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e17",
+    "foreground": "#e8edf9",
+    "primary": "#9368f8",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#c4b5fd",
+    "sidebar": "#090c14",
+    "card": "#121726",
+    "homeGlow": "#9368f830",
+    "border": "#94a3b82e",
+    "cardBorder": "#a855f738",
+    "link": "#7dd3fc",
+    "success": "#34d399",
+    "warning": "#fbbf24",
+    "error": "#f87171"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/imprint_wallpaper.png",
+      "rendering": "auto",
+      "opacity": 0.43
+    },
+    "chat": {
+      "src": "assets/imprint_wallpaper.png",
+      "rendering": "auto",
+      "opacity": 0.26
+    }
+  }
+}

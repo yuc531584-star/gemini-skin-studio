@@ -1,0 +1,12 @@
+{
+  "name": "gemini-skin-studio",
+  "displayName": "Gemini 视觉伴侣",
+  "version": "1.0.0",
+  "description": "配置 Antigravity 开机动画视频、四档思考强度无边框动态看板娘、自定义立绘图片与背景透明度。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Gemini 皮肤设置面板",
+    "试播四档思考强度立绘进化动画",
+    "更换开机动画视频或调整看板娘透明度"
+  ]
+}
